@@ -1,3 +1,8 @@
+# TODO
+
+* try using gcc for parameter toying instead of g++
+
+# MISC
     0x0    - 0x3f   interrupt vector table
     0x40   - 0x1fff data_bank0
     0x2000 - 0x3fff data_bank1
