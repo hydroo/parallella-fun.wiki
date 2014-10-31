@@ -1,6 +1,8 @@
 # TODO
 
-* try using gcc for parameter toying instead of g++
+* get single core matmul to decent efficiency
+  * try other loop permutations and hand optimize the c code
+  * if that fails too try assembling yourself
 
 # MISC
     0x0    - 0x3f   interrupt vector table
