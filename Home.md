@@ -4,7 +4,13 @@
   * try other loop permutations and hand optimize the c code
   * if that fails too try assembling yourself
 
-# MISC
+# Misc
+
+## eCore Cannot
+* integer mul
+* float div
+
+## Magic Addresses
     0x0    - 0x3f   interrupt vector table
     0x40   - 0x1fff data_bank0
     0x2000 - 0x3fff data_bank1
