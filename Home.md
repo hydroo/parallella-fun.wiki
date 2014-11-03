@@ -7,8 +7,7 @@
 # Misc
 
 ## eCore Cannot
-* integer mul
-* float div
+* single cycle integer mul, integer div, float div
 
 ## Magic Addresses
     0x0    - 0x3f   interrupt vector table
