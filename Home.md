@@ -6,6 +6,9 @@
 
 # Misc
 
+* run a program via
+`sudo LD_LIBRARY_PATH=$LD_LIBRARY_PATH ./program arguments` ([why](sudo and LD_LIBRARY_PATH))
+
 ## eCore Cannot
 * single cycle integer mul, integer div, float div
 
